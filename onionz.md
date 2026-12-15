@@ -40,3 +40,5 @@ EndChan Backup: http://enxx3byspwsdo446jujc52ucy2pf5urdbhqw3kbsfhlfjwmbpj5smdad.
 
 The Void: http://dpocllz6idpxn53tm2j74namxy47b7w5yp6yrimqmi42iufz3titsqyd.onion/
 
+2skullz: http://46q4awgixk5udtpbvb23w5hbedb7rqodrwcmn7vffee6p5ushedcc7id.onion/
+
